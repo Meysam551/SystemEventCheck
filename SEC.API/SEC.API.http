@@ -1,0 +1,6 @@
+@SEC.API_HostAddress = http://localhost:5294
+
+GET {{SEC.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
